@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T13:56+03:00",
+ "generated_at": "2026-11-28T15:56+03:00",
  "catalog_size": 211,
  "ok": true,
  "notes": [
@@ -8,17 +8,11 @@
  "sodteh_items": 18,
  "offers": 561,
  "linked": 227,
- "in_stock": 106,
+ "in_stock": 104,
  "held_jumps": 0,
  "usd_rate": 45.65,
- "loss_guard_raised": 2,
+ "loss_guard_raised": 1,
  "loss_guard_items": [
-  {
-   "sku": "ЗС02-003",
-   "offer_id": "3203401227",
-   "usd": 880.0,
-   "new_price": 51899
-  },
   {
    "sku": "ЗС02-009",
    "offer_id": "DT-ZS02-009",
