@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-02T19:56+03:00",
- "catalog_size": 219,
+ "generated_at": "2026-12-02T21:56+03:00",
+ "catalog_size": 223,
  "ok": true,
  "notes": [
-  "Droptools USD rate above config: priced at 45.65 instead of 45.5"
+  "Droptools USD rate above config: priced at 45.6 instead of 45.5"
  ],
  "sodteh_items": 18,
  "offers": 561,
  "linked": 226,
  "in_stock": 102,
  "held_jumps": 0,
- "usd_rate": 45.65,
+ "usd_rate": 45.6,
  "loss_guard_raised": 1,
  "loss_guard_items": [
   {
    "sku": "ЗС02-009",
    "offer_id": "DT-ZS02-009",
    "usd": 850.0,
-   "new_price": 50099
+   "new_price": 49999
   }
  ],
  "blocked_brand_offers": 97
