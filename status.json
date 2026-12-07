@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T23:55+03:00",
+ "generated_at": "2026-12-08T01:56+03:00",
  "catalog_size": 239,
  "ok": true,
  "notes": [
@@ -9,7 +9,7 @@
  "bundles": 45,
  "offers": 647,
  "linked": 312,
- "in_stock": 183,
+ "in_stock": 181,
  "held_jumps": 0,
  "usd_rate": 45.6,
  "loss_guard_raised": 1,
@@ -21,5 +21,5 @@
    "new_price": 49999
   }
  ],
- "blocked_brand_offers": 97
+ "blocked_brand_offers": 99
 }
