@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T15:56+03:00",
+ "generated_at": "2026-12-08T17:56+03:00",
  "catalog_size": 240,
  "ok": true,
  "notes": [
@@ -12,13 +12,103 @@
  "in_stock": 180,
  "held_jumps": 0,
  "usd_rate": 45.55,
- "loss_guard_raised": 1,
+ "loss_guard_raised": 16,
  "loss_guard_items": [
   {
    "sku": "ЗС02-009",
    "offer_id": "DT-ZS02-009",
    "usd": 850.0,
    "new_price": 49999
+  },
+  {
+   "sku": "ІН03-002+АК03-008",
+   "offer_id": "KIT-IN03-002_AK03-008",
+   "usd": 565.0,
+   "new_price": 36299
+  },
+  {
+   "sku": "ІН03-002+АК03-036",
+   "offer_id": "KIT-IN03-002_AK03-036",
+   "usd": 515.0,
+   "new_price": 33099
+  },
+  {
+   "sku": "ІН03-009+АК03-002",
+   "offer_id": "KIT-IN03-009_AK03-002",
+   "usd": 1110.0,
+   "new_price": 71199
+  },
+  {
+   "sku": "ІН03-018+АК03-014",
+   "offer_id": "KIT-IN03-018_AK03-014",
+   "usd": 2035.0,
+   "new_price": 130499
+  },
+  {
+   "sku": "ІН03-018+АК03-027",
+   "offer_id": "KIT-IN03-018_AK03-027",
+   "usd": 2135.0,
+   "new_price": 136899
+  },
+  {
+   "sku": "ІН03-019+АК03-027",
+   "offer_id": "KIT-IN03-019_AK03-027",
+   "usd": 2335.0,
+   "new_price": 149699
+  },
+  {
+   "sku": "ІН03-019+АК03-029",
+   "offer_id": "KIT-IN03-019_AK03-029",
+   "usd": 2600.0,
+   "new_price": 166699
+  },
+  {
+   "sku": "ІН03-019+АК03-037",
+   "offer_id": "KIT-IN03-019_AK03-037",
+   "usd": 1920.0,
+   "new_price": 123099
+  },
+  {
+   "sku": "ІН03-020+АК03-012",
+   "offer_id": "KIT-IN03-020_AK03-012",
+   "usd": 2300.0,
+   "new_price": 147499
+  },
+  {
+   "sku": "ІН03-020+АК03-014",
+   "offer_id": "KIT-IN03-020_AK03-014",
+   "usd": 2365.0,
+   "new_price": 151599
+  },
+  {
+   "sku": "ІН03-020+АК03-026x2",
+   "offer_id": "KIT-IN03-020_AK03-026x2",
+   "usd": 3160.0,
+   "new_price": 202599
+  },
+  {
+   "sku": "ІН03-020+АК03-027",
+   "offer_id": "KIT-IN03-020_AK03-027",
+   "usd": 2465.0,
+   "new_price": 158099
+  },
+  {
+   "sku": "ІН03-020+АК03-029",
+   "offer_id": "KIT-IN03-020_AK03-029",
+   "usd": 2730.0,
+   "new_price": 174999
+  },
+  {
+   "sku": "ІН03-023+АК03-037",
+   "offer_id": "KIT-IN03-023_AK03-037",
+   "usd": 1800.0,
+   "new_price": 115399
+  },
+  {
+   "sku": "ІН03-026+АК03-001",
+   "offer_id": "KIT-IN03-026_AK03-001",
+   "usd": 1295.0,
+   "new_price": 83099
   }
  ],
  "blocked_brand_offers": 99
