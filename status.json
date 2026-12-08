@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-08T13:56+03:00",
- "catalog_size": 239,
+ "generated_at": "2026-12-08T15:56+03:00",
+ "catalog_size": 240,
  "ok": true,
  "notes": [
-  "Droptools USD rate above config: priced at 45.6 instead of 45.5"
+  "Droptools USD rate above config: priced at 45.55 instead of 45.5"
  ],
  "sodteh_items": 18,
  "bundles": 45,
  "offers": 647,
- "linked": 312,
- "in_stock": 181,
+ "linked": 311,
+ "in_stock": 180,
  "held_jumps": 0,
- "usd_rate": 45.6,
+ "usd_rate": 45.55,
  "loss_guard_raised": 1,
  "loss_guard_items": [
   {
