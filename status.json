@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T13:56+03:00",
+ "generated_at": "2026-12-12T15:55+03:00",
  "catalog_size": 240,
  "ok": true,
  "notes": [
@@ -9,7 +9,7 @@
  "bundles": 45,
  "offers": 647,
  "linked": 312,
- "in_stock": 179,
+ "in_stock": 177,
  "held_jumps": 0,
  "usd_rate": 45.7,
  "loss_guard_raised": 2,
