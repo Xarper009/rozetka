@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T01:56+03:00",
+ "generated_at": "2026-12-16T03:55+03:00",
  "catalog_size": 244,
  "ok": true,
  "notes": [
@@ -15,10 +15,10 @@
  "loss_guard_raised": 1,
  "loss_guard_items": [
   {
-   "sku": "ЗС02-008",
-   "offer_id": "DT-ZS02-008",
-   "usd": 900.0,
-   "new_price": 53099
+   "sku": "ЗС02-009",
+   "offer_id": "DT-ZS02-009",
+   "usd": 850.0,
+   "new_price": 50099
   }
  ],
  "blocked_brand_offers": 99
